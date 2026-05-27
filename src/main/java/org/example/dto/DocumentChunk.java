@@ -10,7 +10,6 @@ import lombok.Setter;
 @Getter
 public class DocumentChunk {
 
-    // Getters and Setters
     /**
      * 分片内容
      */
@@ -39,6 +38,14 @@ public class DocumentChunk {
     public DocumentChunk() {
     }
 
+    /**
+     * 创建文档分片。
+     *
+     * @param content 分片内容
+     * @param startIndex 分片在原文档中的起始位置
+     * @param endIndex 分片在原文档中的结束位置
+     * @param chunkIndex 分片序号，从 0 开始
+     */
     public DocumentChunk(String content, int startIndex, int endIndex, int chunkIndex) {
         this.content = content;
         this.startIndex = startIndex;
